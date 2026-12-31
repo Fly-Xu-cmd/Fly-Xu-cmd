@@ -1,0 +1,25 @@
+<img src="./assets/banner.png" alt="Hi, I'm Fly — Full-stack developer。像素工作台旁，一只黑猫坐在窗前。" width="100%">
+
+## 你好呀，我是徐飞，也可以叫我若木。
+
+我平时做 Web 全栈开发，写得最多的是 TypeScript。前端常用 React，后端用 Node.js 和 Go。也用 Vue 和 uni-app 做过[校园小程序](https://github.com/Fly-Xu-cmd/CampusHub_frontend)。
+
+偶尔也折腾一下硬件。之前做了个能用手机打开的[蓝牙密码箱](https://github.com/Fly-Xu-cmd/blue-lock)，手机端用的是 React Native，写到开发板那边就得切到 C++ 了。
+
+### 常用技术栈
+
+<img src="./assets/icons/frontend.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**前端**&emsp;&emsp;&emsp;&emsp;TypeScript · React · Next.js · Vue 3
+
+<img src="./assets/icons/backend.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**后端**&emsp;&emsp;&emsp;&emsp;Node.js · Go · Gin · MySQL · Redis
+
+<img src="./assets/icons/cross-platform.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**跨端**&emsp;&emsp;&emsp;&emsp;React Native · uni-app · Electron
+
+<img src="./assets/icons/ai.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**AI 应用**&emsp;&emsp;&ensp;&nbsp;Python · FastAPI · LangGraph
+
+<img src="./assets/icons/tooling.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**测试和部署**&emsp;Playwright · Docker · GitHub Actions
+
+### 最近在做 RAG 评测
+
+最近写了个能查文档的问答服务。我挑了十条回答，自己先打了一遍分，又让模型打了一遍。结果完全一致。仔细一看，我俩全打了勾。那写个只会打勾的程序也行啊。
+
+后来我把答案里的 29 元改成了 99 元，又让它判了一次。[这次实验](https://xylxf.xyz/posts/rag-2)记在了我的博客[「若木的小世界」](https://xylxf.xyz)里。
