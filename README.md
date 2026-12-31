@@ -1,6 +1,6 @@
 <img src="./assets/banner-finn.png" alt="Hi, I'm Finn — Full-stack developer。像素工作台旁，一只黑猫坐在窗前。" width="100%">
 
-## 你好呀，我是徐飞，也可以叫我若木。
+## 你好呀，我是徐飞 👋
 
 我平时做 Web 全栈开发，写得最多的是 TypeScript。前端常用 React，后端用 Node.js 和 Go。也用 Vue 和 uni-app 做过[校园小程序](https://github.com/Fly-Xu-cmd/CampusHub_frontend)。
 
@@ -22,4 +22,6 @@
 
 最近写了个能查文档的问答服务。我挑了十条回答，自己先打了一遍分，又让模型打了一遍。结果完全一致。仔细一看，我俩全打了勾。那写个只会打勾的程序也行啊。
 
-后来我把答案里的 29 元改成了 99 元，又让它判了一次。[这次实验](https://xylxf.xyz/posts/rag-2)记在了我的博客[「若木的小世界」](https://xylxf.xyz)里。
+后来我把答案里的 29 元改成了 99 元，又让它判了一次。
+
+我还有一个个人博客[「若木的小世界」](https://xylxf.xyz)，用「若木」这个名字记录一些技术实践和生活琐事。[这次实验](https://xylxf.xyz/posts/rag-2)也记在了里面。
