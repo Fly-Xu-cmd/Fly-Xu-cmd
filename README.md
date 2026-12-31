@@ -1,4 +1,4 @@
-<img src="./assets/banner.png" alt="Hi, I'm Fly — Full-stack developer。像素工作台旁，一只黑猫坐在窗前。" width="100%">
+<img src="./assets/banner-finn.png" alt="Hi, I'm Finn — Full-stack developer。像素工作台旁，一只黑猫坐在窗前。" width="100%">
 
 ## 你好呀，我是徐飞，也可以叫我若木。
 
