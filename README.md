@@ -2,9 +2,9 @@
 
 ## 你好呀，我是徐飞 👋
 
-我是一名全栈开发者，平时写得最多的是 TypeScript。前端常用 React，也用 Vue 和 uni-app 做过[校园小程序](https://github.com/Fly-Xu-cmd/CampusHub_frontend)。后端我比较熟悉 Node.js 和 Python，也用 Go 写过接口。
+我是一名全栈开发者，喜欢折腾新技术，碰到感兴趣的东西总想动手试试。我常借助 AI 把想法做出来，再慢慢打磨细节。哪怕只是个自己用的小工具，也希望它看着舒服、用着顺手。
 
-我常跟 AI 一起写代码。有了想法就先做一版，自己用用看，哪儿不顺手就改哪儿。
+平时写得最多的是 TypeScript。前端常用 React，也用 Vue 和 uni-app 做过[校园小程序](https://github.com/Fly-Xu-cmd/CampusHub_frontend)。后端我比较熟悉 Node.js 和 Python，也用 Go 写过接口。
 
 偶尔也折腾一下硬件。之前做了个能用手机打开的[蓝牙密码箱](https://github.com/Fly-Xu-cmd/blue-lock)，手机端用的是 React Native，写到开发板那边就得切到 C++ 了。
 
