@@ -2,7 +2,7 @@
 
 ## 你好呀，我是徐飞 👋
 
-我是一名全栈开发者，平时写得最多的是 TypeScript。前端常用 React，后端用 Node.js 和 Go。也用 Vue 和 uni-app 做过[校园小程序](https://github.com/Fly-Xu-cmd/CampusHub_frontend)。
+我是一名全栈开发者，平时写得最多的是 TypeScript。前端常用 React，也用 Vue 和 uni-app 做过[校园小程序](https://github.com/Fly-Xu-cmd/CampusHub_frontend)。后端我比较熟悉 Node.js 和 Python，也用 Go 写过接口。
 
 偶尔也折腾一下硬件。之前做了个能用手机打开的[蓝牙密码箱](https://github.com/Fly-Xu-cmd/blue-lock)，手机端用的是 React Native，写到开发板那边就得切到 C++ 了。
 
@@ -10,7 +10,7 @@
 
 <img src="./assets/icons/frontend.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**前端**&emsp;&emsp;&emsp;&emsp;TypeScript · React · Next.js · Vue 3
 
-<img src="./assets/icons/backend.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**后端**&emsp;&emsp;&emsp;&emsp;Node.js · Go · Gin · MySQL · Redis
+<img src="./assets/icons/backend.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**后端**&emsp;&emsp;&emsp;&emsp;Node.js · Python · FastAPI · Go · Gin · MySQL · Redis
 
 <img src="./assets/icons/cross-platform.png" alt="" width="22" height="22" align="absmiddle"> &nbsp;**跨端**&emsp;&emsp;&emsp;&emsp;React Native · uni-app · Electron
 
