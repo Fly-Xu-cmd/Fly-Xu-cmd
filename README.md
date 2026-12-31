@@ -4,7 +4,7 @@
 
 我是一名全栈开发者，平时写得最多的是 TypeScript。前端常用 React，也用 Vue 和 uni-app 做过[校园小程序](https://github.com/Fly-Xu-cmd/CampusHub_frontend)。后端我比较熟悉 Node.js 和 Python，也用 Go 写过接口。
 
-我也常用 AI 辅助开发。碰上复杂点的需求，我会开两个 Codex 会话，一个跟我一起改代码，另一个对照需求审一遍，看看有没有漏掉的情况。
+我常跟 AI 一起写代码。有了想法就先做一版，自己用用看，哪儿不顺手就改哪儿。
 
 偶尔也折腾一下硬件。之前做了个能用手机打开的[蓝牙密码箱](https://github.com/Fly-Xu-cmd/blue-lock)，手机端用的是 React Native，写到开发板那边就得切到 C++ 了。
 
